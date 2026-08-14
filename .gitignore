@@ -1,0 +1,10 @@
+dist/*
+node_modules
+.env
+.pnpm-store
+bot_sessions/
+*tokens
+.wwebjs*
+
+.log
+*qr.png
