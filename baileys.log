@@ -1,0 +1,476 @@
+[2026-06-07T18:06:08.980Z] Connection update: connecting
+[2026-06-07T18:06:09.508Z] Connection update: undefined
+[2026-06-07T18:06:09.508Z] QR Code received
+[2026-06-07T18:06:34.513Z] Connection update: undefined
+[2026-06-07T18:06:34.884Z] Connection update: close
+[2026-06-07T18:06:34.884Z] Connection closed. Status: 515, Reason: Stream Errored (restart required)
+[2026-06-07T18:06:34.884Z] Reconnection attempt 1/10 in 1000ms
+[2026-06-07T18:06:35.892Z] Connection update: connecting
+[2026-06-07T18:06:39.898Z] Connection update: undefined
+[2026-06-07T18:06:40.190Z] Connection update: open
+[2026-06-07T18:06:40.191Z] Connection opened successfully
+[2026-06-07T18:15:22.972Z] Iniciando limpieza de recursos...
+[2026-06-07T18:21:41.039Z] Connection update: connecting
+[2026-06-07T18:21:43.139Z] Connection update: undefined
+[2026-06-07T18:21:43.239Z] Connection update: undefined
+[2026-06-07T18:21:43.239Z] Connection update: open
+[2026-06-07T18:21:43.239Z] Connection opened successfully
+[2026-06-07T18:22:57.470Z] Iniciando limpieza de recursos...
+[2026-06-07T18:23:00.327Z] Connection update: connecting
+[2026-06-07T18:23:01.824Z] Connection update: undefined
+[2026-06-07T18:23:02.092Z] Connection update: undefined
+[2026-06-07T18:23:02.093Z] Connection update: open
+[2026-06-07T18:23:02.093Z] Connection opened successfully
+[2026-06-07T18:23:20.473Z] Iniciando limpieza de recursos...
+[2026-08-10T02:45:27.148Z] Connection update: connecting
+[2026-08-10T02:45:29.738Z] Connection update: close
+[2026-08-10T02:45:29.739Z] Connection closed. Status: 401, Reason: Connection Failure
+[2026-08-10T02:45:29.739Z] Logged out, clearing session and restarting...
+[2026-08-10T02:45:29.998Z] Reconnection attempt 1/10 in 1000ms
+[2026-08-10T02:45:31.033Z] Connection update: connecting
+[2026-08-10T02:45:35.992Z] Connection update: close
+[2026-08-10T02:45:35.992Z] Connection closed. Status: 405, Reason: Connection Failure
+[2026-08-10T02:45:35.992Z] Critical error, stopping reconnection attempts
+[2026-08-10T02:46:43.304Z] Connection update: connecting
+[2026-08-10T02:46:46.613Z] Connection update: close
+[2026-08-10T02:46:46.613Z] Connection closed. Status: 405, Reason: Connection Failure
+[2026-08-10T02:46:46.614Z] Critical error, stopping reconnection attempts
+[2026-08-10T02:50:47.787Z] Connection update: connecting
+[2026-08-10T02:50:51.494Z] Connection update: close
+[2026-08-10T02:50:51.495Z] Connection closed. Status: 405, Reason: Connection Failure
+[2026-08-10T02:50:51.495Z] Critical error, stopping reconnection attempts
+[2026-08-10T03:01:11.621Z] Connection update: connecting
+[2026-08-10T03:01:15.939Z] Connection update: close
+[2026-08-10T03:01:15.939Z] Connection closed. Status: 405, Reason: Connection Failure
+[2026-08-10T03:01:15.939Z] Critical error, stopping reconnection attempts
+[2026-08-10T03:03:22.020Z] Connection update: connecting
+[2026-08-10T03:03:22.809Z] Connection update: close
+[2026-08-10T03:03:22.809Z] Connection closed. Status: 405, Reason: Connection Failure
+[2026-08-10T03:03:22.810Z] Critical error, stopping reconnection attempts
+[2026-08-10T03:04:44.916Z] Connection update: connecting
+[2026-08-10T03:04:48.746Z] Connection update: close
+[2026-08-10T03:04:48.746Z] Connection closed. Status: 405, Reason: Connection Failure
+[2026-08-10T03:04:48.746Z] Critical error, stopping reconnection attempts
+[2026-08-10T03:18:55.421Z] Connection update: connecting
+[2026-08-10T03:18:59.213Z] Connection update: close
+[2026-08-10T03:18:59.213Z] Connection closed. Status: 405, Reason: Connection Failure
+[2026-08-10T03:18:59.213Z] Critical error, stopping reconnection attempts
+[2026-08-10T03:21:07.867Z] Connection update: connecting
+[2026-08-10T03:21:12.640Z] Connection update: close
+[2026-08-10T03:21:12.640Z] Connection closed. Status: 405, Reason: Connection Failure
+[2026-08-10T03:21:12.640Z] Critical error, stopping reconnection attempts
+[2026-08-10T03:24:18.712Z] Connection update: connecting
+[2026-08-10T03:24:22.535Z] Connection update: close
+[2026-08-10T03:24:22.535Z] Connection closed. Status: 405, Reason: Connection Failure
+[2026-08-10T03:24:22.535Z] Critical error, stopping reconnection attempts
+[2026-08-10T03:35:59.183Z] Connection update: connecting
+[2026-08-10T03:35:59.642Z] Connection update: undefined
+[2026-08-10T03:35:59.643Z] QR Code received
+[2026-08-10T03:36:17.149Z] Connection update: undefined
+[2026-08-10T03:36:17.741Z] Connection update: close
+[2026-08-10T03:36:17.741Z] Connection closed. Status: 515, Reason: Stream Errored (restart required)
+[2026-08-10T03:36:17.741Z] Reconnection attempt 1/10 in 1000ms
+[2026-08-10T03:36:18.759Z] Connection update: connecting
+[2026-08-10T03:36:22.443Z] Connection update: undefined
+[2026-08-10T03:36:22.598Z] Connection update: open
+[2026-08-10T03:36:22.599Z] Connection opened successfully
+[2026-08-10T03:44:00.027Z] Connection update: close
+[2026-08-10T03:44:00.027Z] Connection closed. Status: 401, Reason: Stream Errored (conflict)
+[2026-08-10T03:44:00.027Z] Logged out, clearing session and restarting...
+[2026-08-10T03:44:00.260Z] Reconnection attempt 1/10 in 1000ms
+[2026-08-10T03:44:01.282Z] Connection update: connecting
+[2026-08-10T03:44:01.838Z] Connection update: undefined
+[2026-08-10T03:44:01.838Z] QR Code received
+[2026-08-10T03:52:56.929Z] Connection update: connecting
+[2026-08-10T03:52:58.066Z] Connection update: undefined
+[2026-08-10T03:52:58.066Z] QR Code received
+[2026-08-10T03:53:11.511Z] Connection update: undefined
+[2026-08-10T03:53:13.126Z] Connection update: close
+[2026-08-10T03:53:13.126Z] Connection closed. Status: 515, Reason: Stream Errored (restart required)
+[2026-08-10T03:53:13.127Z] Reconnection attempt 1/10 in 1000ms
+[2026-08-10T03:53:14.138Z] Connection update: connecting
+[2026-08-10T03:53:16.328Z] Connection update: undefined
+[2026-08-10T03:53:16.512Z] Connection update: open
+[2026-08-10T03:53:16.512Z] Connection opened successfully
+[2026-08-13T02:33:40.147Z] Connection update: connecting
+[2026-08-13T02:33:40.714Z] Connection update: undefined
+[2026-08-13T02:33:40.714Z] QR Code received
+[2026-08-13T02:34:20.729Z] Connection update: undefined
+[2026-08-13T02:34:20.729Z] QR Code received
+[2026-08-13T02:34:52.171Z] Connection update: undefined
+[2026-08-13T02:34:52.705Z] Connection update: close
+[2026-08-13T02:34:52.705Z] Connection closed. Status: 515, Reason: Stream Errored (restart required)
+[2026-08-13T02:34:52.705Z] Reconnection attempt 1/10 in 1000ms
+[2026-08-13T02:34:53.721Z] Connection update: connecting
+[2026-08-13T02:34:57.798Z] Connection update: undefined
+[2026-08-13T02:34:57.952Z] Connection update: open
+[2026-08-13T02:34:57.952Z] Connection opened successfully
+[2026-08-13T02:46:43.624Z] Connection update: connecting
+[2026-08-13T02:47:00.114Z] Connection update: undefined
+[2026-08-13T02:47:00.243Z] Connection update: open
+[2026-08-13T02:47:00.243Z] Connection opened successfully
+[2026-08-13T02:48:58.935Z] Connection update: close
+[2026-08-13T02:48:58.935Z] Connection closed. Status: 408, Reason: Connection was lost
+[2026-08-13T02:48:58.935Z] Reconnection attempt 1/10 in 1000ms
+[2026-08-13T02:48:59.943Z] Connection update: connecting
+[2026-08-13T02:49:11.975Z] Connection update: close
+[2026-08-13T02:49:11.975Z] Connection closed. Status: 408, Reason: WebSocket Error (getaddrinfo ENOTFOUND web.whatsapp.com)
+[2026-08-13T02:49:11.975Z] Reconnection attempt 2/10 in 2000ms
+[2026-08-13T02:49:13.992Z] Connection update: connecting
+[2026-08-13T02:49:25.360Z] Connection update: undefined
+[2026-08-13T02:49:25.859Z] Connection update: open
+[2026-08-13T02:49:25.859Z] Connection opened successfully
+[2026-08-13T02:50:14.320Z] Connection update: close
+[2026-08-13T02:50:14.320Z] Connection closed. Status: 408, Reason: Connection was lost
+[2026-08-13T02:50:14.320Z] Reconnection attempt 1/10 in 1000ms
+[2026-08-13T02:50:15.328Z] Connection update: connecting
+[2026-08-13T02:50:16.867Z] Connection update: open
+[2026-08-13T02:50:16.867Z] Connection opened successfully
+[2026-08-13T02:50:17.072Z] Connection update: undefined
+[2026-08-13T02:50:55.843Z] Connection update: close
+[2026-08-13T02:50:55.843Z] Connection closed. Status: 408, Reason: Connection was lost
+[2026-08-13T02:50:55.843Z] Reconnection attempt 1/10 in 1000ms
+[2026-08-13T02:50:56.853Z] Connection update: connecting
+[2026-08-13T02:51:00.072Z] Connection update: undefined
+[2026-08-13T02:51:00.811Z] Connection update: open
+[2026-08-13T02:51:00.811Z] Connection opened successfully
+[2026-08-13T02:51:18.259Z] Connection update: close
+[2026-08-13T02:51:18.259Z] Connection closed. Status: 408, Reason: Connection was lost
+[2026-08-13T02:51:18.259Z] Reconnection attempt 1/10 in 1000ms
+[2026-08-13T02:51:19.268Z] Connection update: connecting
+[2026-08-13T02:51:21.659Z] Connection update: undefined
+[2026-08-13T02:51:21.825Z] Connection update: open
+[2026-08-13T02:51:21.825Z] Connection opened successfully
+[2026-08-13T02:53:48.573Z] Connection update: close
+[2026-08-13T02:53:48.573Z] Connection closed. Status: 401, Reason: Stream Errored (conflict)
+[2026-08-13T02:53:48.573Z] Logged out, clearing session and restarting...
+[2026-08-13T02:53:48.806Z] Reconnection attempt 1/10 in 1000ms
+[2026-08-13T02:53:49.836Z] Connection update: connecting
+[2026-08-13T02:53:51.674Z] Connection update: undefined
+[2026-08-13T02:53:51.674Z] QR Code received
+[2026-08-13T02:54:31.696Z] Connection update: undefined
+[2026-08-13T02:54:31.696Z] QR Code received
+[2026-08-13T02:55:10.957Z] Connection update: close
+[2026-08-13T02:55:10.957Z] Connection closed. Status: 408, Reason: Connection was lost
+[2026-08-13T02:55:10.957Z] Reconnection attempt 2/10 in 2000ms
+[2026-08-13T02:55:12.981Z] Connection update: connecting
+[2026-08-13T02:55:12.982Z] Connection update: close
+[2026-08-13T02:55:12.982Z] Connection closed. Status: 408, Reason: WebSocket Error (getaddrinfo ENOTFOUND web.whatsapp.com)
+[2026-08-13T02:55:12.982Z] Reconnection attempt 3/10 in 4000ms
+[2026-08-13T02:55:17.004Z] Connection update: connecting
+[2026-08-13T02:55:17.004Z] Connection update: close
+[2026-08-13T02:55:17.004Z] Connection closed. Status: 408, Reason: WebSocket Error (getaddrinfo ENOTFOUND web.whatsapp.com)
+[2026-08-13T02:55:17.005Z] Reconnection attempt 4/10 in 8000ms
+[2026-08-13T02:55:25.039Z] Connection update: connecting
+[2026-08-13T02:55:25.040Z] Connection update: close
+[2026-08-13T02:55:25.040Z] Connection closed. Status: 408, Reason: WebSocket Error (getaddrinfo ENOTFOUND web.whatsapp.com)
+[2026-08-13T02:55:25.040Z] Reconnection attempt 5/10 in 16000ms
+[2026-08-13T02:55:41.053Z] Connection update: connecting
+[2026-08-13T02:55:41.054Z] Connection update: close
+[2026-08-13T02:55:41.054Z] Connection closed. Status: 408, Reason: WebSocket Error (getaddrinfo ENOTFOUND web.whatsapp.com)
+[2026-08-13T02:55:41.054Z] Reconnection attempt 6/10 in 30000ms
+[2026-08-13T02:56:11.067Z] Connection update: connecting
+[2026-08-13T02:57:26.052Z] Connection update: close
+[2026-08-13T02:57:26.052Z] Connection closed. Status: 408, Reason: WebSocket Error (read ECONNRESET)
+[2026-08-13T02:57:26.052Z] Reconnection attempt 7/10 in 30000ms
+[2026-08-13T02:57:56.072Z] Connection update: connecting
+[2026-08-13T02:57:57.260Z] Connection update: undefined
+[2026-08-13T02:57:57.260Z] QR Code received
+[2026-08-13T02:58:37.276Z] Connection update: undefined
+[2026-08-13T02:58:37.276Z] QR Code received
+[2026-08-13T02:59:17.286Z] Connection update: undefined
+[2026-08-13T02:59:17.287Z] QR Code received
+[2026-08-13T02:59:57.293Z] Connection update: undefined
+[2026-08-13T02:59:57.294Z] QR Code received
+[2026-08-13T03:00:37.310Z] Connection update: undefined
+[2026-08-13T03:00:37.311Z] QR Code received
+[2026-08-13T03:01:35.853Z] Connection update: connecting
+[2026-08-13T03:01:36.389Z] Connection update: undefined
+[2026-08-13T03:01:36.389Z] QR Code received
+[2026-08-13T03:01:41.024Z] Connection update: undefined
+[2026-08-13T03:01:41.520Z] Connection update: close
+[2026-08-13T03:01:41.520Z] Connection closed. Status: 515, Reason: Stream Errored (restart required)
+[2026-08-13T03:01:41.520Z] Reconnection attempt 1/10 in 1000ms
+[2026-08-13T03:01:42.538Z] Connection update: connecting
+[2026-08-13T03:01:44.844Z] Connection update: undefined
+[2026-08-13T03:01:45.020Z] Connection update: open
+[2026-08-13T03:01:45.020Z] Connection opened successfully
+[2026-08-13T03:02:49.276Z] LID resolved: 1821284249696@lid -> 573242329685:0@s.whatsapp.net
+[2026-08-13T03:03:26.321Z] Connection update: close
+[2026-08-13T03:03:26.321Z] Connection closed. Status: 401, Reason: Stream Errored (conflict)
+[2026-08-13T03:03:26.321Z] Logged out, clearing session and restarting...
+[2026-08-13T03:03:26.623Z] Reconnection attempt 1/10 in 1000ms
+[2026-08-13T03:03:27.643Z] Connection update: connecting
+[2026-08-13T03:03:28.453Z] Connection update: undefined
+[2026-08-13T03:03:28.453Z] QR Code received
+[2026-08-13T03:04:08.467Z] Connection update: undefined
+[2026-08-13T03:04:08.467Z] QR Code received
+[2026-08-13T03:04:48.483Z] Connection update: undefined
+[2026-08-13T03:04:48.484Z] QR Code received
+[2026-08-13T03:05:25.050Z] Connection update: undefined
+[2026-08-13T03:05:26.139Z] Connection update: close
+[2026-08-13T03:05:26.139Z] Connection closed. Status: 515, Reason: Stream Errored (restart required)
+[2026-08-13T03:05:26.140Z] Reconnection attempt 2/10 in 2000ms
+[2026-08-13T03:05:28.148Z] Connection update: connecting
+[2026-08-13T03:05:31.410Z] Connection update: undefined
+[2026-08-13T03:05:31.617Z] Connection update: open
+[2026-08-13T03:05:31.617Z] Connection opened successfully
+[2026-08-13T03:20:16.362Z] Connection update: connecting
+[2026-08-13T03:20:17.762Z] Connection update: undefined
+[2026-08-13T03:20:17.858Z] Connection update: undefined
+[2026-08-13T03:20:17.859Z] Connection update: open
+[2026-08-13T03:20:17.859Z] Connection opened successfully
+[2026-08-13T03:40:06.741Z] Connection update: connecting
+[2026-08-13T03:40:07.441Z] Connection update: undefined
+[2026-08-13T03:40:07.441Z] QR Code received
+[2026-08-13T03:40:47.464Z] Connection update: undefined
+[2026-08-13T03:40:47.464Z] QR Code received
+[2026-08-13T03:41:27.480Z] Connection update: undefined
+[2026-08-13T03:41:27.481Z] QR Code received
+[2026-08-13T03:41:29.074Z] Connection update: undefined
+[2026-08-13T03:41:29.601Z] Connection update: close
+[2026-08-13T03:41:29.602Z] Connection closed. Status: 515, Reason: Stream Errored (restart required)
+[2026-08-13T03:41:29.602Z] Reconnection attempt 1/10 in 1000ms
+[2026-08-13T03:41:30.618Z] Connection update: connecting
+[2026-08-13T03:41:34.606Z] Connection update: undefined
+[2026-08-13T03:41:34.705Z] Connection update: open
+[2026-08-13T03:41:34.705Z] Connection opened successfully
+[2026-08-13T03:49:21.443Z] Connection update: close
+[2026-08-13T03:49:21.443Z] Connection closed. Status: 408, Reason: Connection was lost
+[2026-08-13T03:49:21.443Z] Reconnection attempt 1/10 in 1000ms
+[2026-08-13T03:49:22.467Z] Connection update: connecting
+[2026-08-13T03:49:31.879Z] Connection update: undefined
+[2026-08-13T03:49:31.978Z] Connection update: undefined
+[2026-08-13T03:49:31.978Z] Connection update: open
+[2026-08-13T03:49:31.978Z] Connection opened successfully
+[2026-08-13T03:54:11.232Z] Connection update: connecting
+[2026-08-13T03:54:12.498Z] Connection update: undefined
+[2026-08-13T03:54:12.532Z] Connection update: undefined
+[2026-08-13T03:54:12.533Z] Connection update: open
+[2026-08-13T03:54:12.533Z] Connection opened successfully
+[2026-08-13T03:58:30.920Z] Connection update: close
+[2026-08-13T03:58:30.920Z] Connection closed. Status: 428, Reason: Connection Terminated
+[2026-08-13T03:58:30.920Z] Reconnection attempt 1/10 in 1000ms
+[2026-08-13T03:58:31.932Z] Connection update: connecting
+[2026-08-13T03:58:33.673Z] Connection update: undefined
+[2026-08-13T03:58:33.674Z] Connection update: open
+[2026-08-13T03:58:33.674Z] Connection opened successfully
+[2026-08-13T03:58:33.793Z] Connection update: undefined
+[2026-08-13T03:59:32.317Z] Connection update: close
+[2026-08-13T03:59:32.317Z] Connection closed. Status: 408, Reason: Connection was lost
+[2026-08-13T03:59:32.317Z] Reconnection attempt 1/10 in 1000ms
+[2026-08-13T03:59:33.333Z] Connection update: connecting
+[2026-08-13T03:59:35.475Z] Connection update: undefined
+[2026-08-13T03:59:35.869Z] Connection update: undefined
+[2026-08-13T03:59:35.869Z] Connection update: open
+[2026-08-13T03:59:35.869Z] Connection opened successfully
+[2026-08-13T04:01:38.151Z] Connection update: connecting
+[2026-08-13T04:01:40.700Z] Connection update: undefined
+[2026-08-13T04:01:40.909Z] Connection update: undefined
+[2026-08-13T04:01:40.911Z] Connection update: open
+[2026-08-13T04:01:40.911Z] Connection opened successfully
+[2026-08-13T04:01:58.911Z] Connection update: close
+[2026-08-13T04:01:58.911Z] Connection closed. Status: 408, Reason: Connection was lost
+[2026-08-13T04:01:58.911Z] Reconnection attempt 1/10 in 1000ms
+[2026-08-13T04:01:59.930Z] Connection update: connecting
+[2026-08-13T04:02:26.409Z] Connection update: close
+[2026-08-13T04:02:26.410Z] Connection closed. Status: 408, Reason: WebSocket Error (read ECONNRESET)
+[2026-08-13T04:02:26.410Z] Reconnection attempt 2/10 in 2000ms
+[2026-08-13T04:02:28.419Z] Connection update: connecting
+[2026-08-13T04:02:47.785Z] Connection update: close
+[2026-08-13T04:02:47.785Z] Connection closed. Status: 408, Reason: WebSocket Error (read ECONNRESET)
+[2026-08-13T04:02:47.785Z] Reconnection attempt 3/10 in 4000ms
+[2026-08-13T04:02:51.797Z] Connection update: connecting
+[2026-08-13T04:02:55.864Z] Connection update: undefined
+[2026-08-13T04:02:56.073Z] Connection update: undefined
+[2026-08-13T04:02:56.074Z] Connection update: open
+[2026-08-13T04:02:56.074Z] Connection opened successfully
+[2026-08-13T04:06:11.468Z] Connection update: connecting
+[2026-08-13T04:06:12.698Z] Connection update: undefined
+[2026-08-13T04:06:12.746Z] Connection update: undefined
+[2026-08-13T04:06:12.746Z] Connection update: open
+[2026-08-13T04:06:12.746Z] Connection opened successfully
+[2026-08-13T04:10:41.994Z] Connection update: close
+[2026-08-13T04:10:41.994Z] Connection closed. Status: 408, Reason: Connection was lost
+[2026-08-13T04:10:41.994Z] Reconnection attempt 1/10 in 1000ms
+[2026-08-13T04:10:43.014Z] Connection update: connecting
+[2026-08-13T04:10:45.441Z] Connection update: undefined
+[2026-08-13T04:10:45.522Z] Connection update: undefined
+[2026-08-13T04:10:45.522Z] Connection update: open
+[2026-08-13T04:10:45.522Z] Connection opened successfully
+[2026-08-13T04:15:34.545Z] Connection update: connecting
+[2026-08-13T04:15:36.364Z] Connection update: undefined
+[2026-08-13T04:15:36.525Z] Connection update: undefined
+[2026-08-13T04:15:36.525Z] Connection update: open
+[2026-08-13T04:15:36.525Z] Connection opened successfully
+[2026-08-13T04:27:08.276Z] Connection update: connecting
+[2026-08-13T04:27:10.313Z] Connection update: undefined
+[2026-08-13T04:27:10.508Z] Connection update: undefined
+[2026-08-13T04:27:10.508Z] Connection update: open
+[2026-08-13T04:27:10.508Z] Connection opened successfully
+[2026-08-13T05:14:44.261Z] Connection update: connecting
+[2026-08-13T05:14:46.400Z] Connection update: undefined
+[2026-08-13T05:14:46.404Z] Connection update: undefined
+[2026-08-13T05:14:46.404Z] Connection update: open
+[2026-08-13T05:14:46.404Z] Connection opened successfully
+[2026-08-13T18:12:28.951Z] Connection update: connecting
+[2026-08-13T18:12:33.259Z] Connection update: undefined
+[2026-08-13T18:12:33.260Z] Connection update: open
+[2026-08-13T18:12:33.260Z] Connection opened successfully
+[2026-08-13T18:13:00.047Z] Connection update: undefined
+[2026-08-13T18:35:02.686Z] Connection update: connecting
+[2026-08-13T18:35:04.890Z] Connection update: undefined
+[2026-08-13T18:35:05.195Z] Connection update: undefined
+[2026-08-13T18:35:05.197Z] Connection update: open
+[2026-08-13T18:35:05.197Z] Connection opened successfully
+[2026-08-13T19:26:46.800Z] Connection update: close
+[2026-08-13T19:26:46.800Z] Connection closed. Status: 428, Reason: Connection Terminated
+[2026-08-13T19:26:46.801Z] Reconnection attempt 1/10 in 1000ms
+[2026-08-13T19:26:47.808Z] Connection update: connecting
+[2026-08-13T19:26:50.691Z] Connection update: undefined
+[2026-08-13T19:26:51.197Z] Connection update: undefined
+[2026-08-13T19:26:51.198Z] Connection update: open
+[2026-08-13T19:26:51.198Z] Connection opened successfully
+[2026-08-13T19:39:24.833Z] Connection update: connecting
+[2026-08-13T19:39:26.883Z] Connection update: undefined
+[2026-08-13T19:39:26.883Z] QR Code received
+[2026-08-13T19:40:06.898Z] Connection update: undefined
+[2026-08-13T19:40:06.899Z] QR Code received
+[2026-08-13T19:40:46.910Z] Connection update: undefined
+[2026-08-13T19:40:46.910Z] QR Code received
+[2026-08-13T19:41:26.919Z] Connection update: undefined
+[2026-08-13T19:41:26.919Z] QR Code received
+[2026-08-13T19:42:06.922Z] Connection update: undefined
+[2026-08-13T19:42:06.922Z] QR Code received
+[2026-08-13T19:42:46.939Z] Connection update: undefined
+[2026-08-13T19:42:46.939Z] QR Code received
+[2026-08-13T19:42:56.720Z] Connection update: close
+[2026-08-13T19:42:56.720Z] Connection closed. Status: 428, Reason: Connection Terminated by Server
+[2026-08-13T19:42:56.720Z] Reconnection attempt 1/10 in 1000ms
+[2026-08-13T19:42:57.747Z] Connection update: connecting
+[2026-08-13T19:42:59.698Z] Connection update: undefined
+[2026-08-13T19:42:59.698Z] QR Code received
+[2026-08-13T19:43:39.707Z] Connection update: undefined
+[2026-08-13T19:43:39.708Z] QR Code received
+[2026-08-13T19:44:19.716Z] Connection update: undefined
+[2026-08-13T19:44:19.716Z] QR Code received
+[2026-08-13T19:44:59.733Z] Connection update: undefined
+[2026-08-13T19:44:59.733Z] QR Code received
+[2026-08-13T19:45:39.743Z] Connection update: undefined
+[2026-08-13T19:45:39.743Z] QR Code received
+[2026-08-13T19:46:19.747Z] Connection update: undefined
+[2026-08-13T19:46:19.747Z] QR Code received
+[2026-08-13T19:46:29.840Z] Connection update: close
+[2026-08-13T19:46:29.840Z] Connection closed. Status: 428, Reason: Connection Terminated by Server
+[2026-08-13T19:46:29.840Z] Reconnection attempt 2/10 in 2000ms
+[2026-08-13T19:46:31.863Z] Connection update: connecting
+[2026-08-13T19:46:33.937Z] Connection update: undefined
+[2026-08-13T19:46:33.937Z] QR Code received
+[2026-08-13T19:47:13.948Z] Connection update: undefined
+[2026-08-13T19:47:13.948Z] QR Code received
+[2026-08-13T19:47:53.952Z] Connection update: undefined
+[2026-08-13T19:47:53.953Z] QR Code received
+[2026-08-13T19:48:33.959Z] Connection update: undefined
+[2026-08-13T19:48:33.959Z] QR Code received
+[2026-08-13T19:49:13.968Z] Connection update: undefined
+[2026-08-13T19:49:13.968Z] QR Code received
+[2026-08-13T19:49:53.982Z] Connection update: undefined
+[2026-08-13T19:49:53.982Z] QR Code received
+[2026-08-13T19:50:04.487Z] Connection update: close
+[2026-08-13T19:50:04.488Z] Connection closed. Status: 428, Reason: Connection Terminated by Server
+[2026-08-13T19:50:04.488Z] Reconnection attempt 3/10 in 4000ms
+[2026-08-13T19:50:08.513Z] Connection update: connecting
+[2026-08-13T19:50:10.809Z] Connection update: undefined
+[2026-08-13T19:50:10.809Z] QR Code received
+[2026-08-13T19:50:50.828Z] Connection update: undefined
+[2026-08-13T19:50:50.830Z] QR Code received
+[2026-08-13T19:51:30.837Z] Connection update: undefined
+[2026-08-13T19:51:30.837Z] QR Code received
+[2026-08-13T19:52:10.844Z] Connection update: undefined
+[2026-08-13T19:52:10.844Z] QR Code received
+[2026-08-13T19:52:50.860Z] Connection update: undefined
+[2026-08-13T19:52:50.860Z] QR Code received
+[2026-08-13T19:53:30.874Z] Connection update: undefined
+[2026-08-13T19:53:30.875Z] QR Code received
+[2026-08-13T19:53:40.786Z] Connection update: close
+[2026-08-13T19:53:40.786Z] Connection closed. Status: 428, Reason: Connection Terminated by Server
+[2026-08-13T19:53:40.786Z] Reconnection attempt 4/10 in 8000ms
+[2026-08-13T19:53:48.812Z] Connection update: connecting
+[2026-08-13T19:53:50.518Z] Connection update: undefined
+[2026-08-13T19:53:50.519Z] QR Code received
+[2026-08-13T19:54:30.533Z] Connection update: undefined
+[2026-08-13T19:54:30.534Z] QR Code received
+[2026-08-13T19:55:10.544Z] Connection update: undefined
+[2026-08-13T19:55:10.544Z] QR Code received
+[2026-08-13T19:55:50.561Z] Connection update: undefined
+[2026-08-13T19:55:50.561Z] QR Code received
+[2026-08-13T19:56:30.568Z] Connection update: undefined
+[2026-08-13T19:56:30.568Z] QR Code received
+[2026-08-13T19:57:10.582Z] Connection update: undefined
+[2026-08-13T19:57:10.582Z] QR Code received
+[2026-08-13T19:57:20.507Z] Connection update: close
+[2026-08-13T19:57:20.507Z] Connection closed. Status: 428, Reason: Connection Terminated by Server
+[2026-08-13T19:57:20.508Z] Reconnection attempt 5/10 in 16000ms
+[2026-08-13T19:57:36.529Z] Connection update: connecting
+[2026-08-13T19:57:38.599Z] Connection update: undefined
+[2026-08-13T19:57:38.599Z] QR Code received
+[2026-08-13T19:58:18.611Z] Connection update: undefined
+[2026-08-13T19:58:18.611Z] QR Code received
+[2026-08-13T19:58:58.621Z] Connection update: undefined
+[2026-08-13T19:58:58.621Z] QR Code received
+[2026-08-13T19:59:38.627Z] Connection update: undefined
+[2026-08-13T19:59:38.627Z] QR Code received
+[2026-08-13T19:59:51.323Z] Connection update: undefined
+[2026-08-13T19:59:51.858Z] Connection update: close
+[2026-08-13T19:59:51.859Z] Connection closed. Status: 515, Reason: Stream Errored (restart required)
+[2026-08-13T19:59:51.859Z] Reconnection attempt 6/10 in 30000ms
+[2026-08-13T20:00:21.871Z] Connection update: connecting
+[2026-08-13T20:00:26.463Z] Connection update: undefined
+[2026-08-13T20:00:26.851Z] Connection update: open
+[2026-08-13T20:00:26.851Z] Connection opened successfully
+[2026-08-13T20:00:52.913Z] Connection update: close
+[2026-08-13T20:00:52.913Z] Connection closed. Status: 401, Reason: Stream Errored (conflict)
+[2026-08-13T20:00:52.913Z] Logged out, clearing session and restarting...
+[2026-08-13T20:00:53.305Z] Reconnection attempt 1/10 in 1000ms
+[2026-08-13T20:00:54.340Z] Connection update: connecting
+[2026-08-13T20:00:55.188Z] Connection update: undefined
+[2026-08-13T20:00:55.188Z] QR Code received
+[2026-08-13T20:01:21.403Z] Connection update: undefined
+[2026-08-13T20:01:21.944Z] Connection update: close
+[2026-08-13T20:01:21.945Z] Connection closed. Status: 515, Reason: Stream Errored (restart required)
+[2026-08-13T20:01:21.945Z] Reconnection attempt 2/10 in 2000ms
+[2026-08-13T20:01:23.955Z] Connection update: connecting
+[2026-08-13T20:01:27.986Z] Connection update: undefined
+[2026-08-13T20:01:28.492Z] Connection update: open
+[2026-08-13T20:01:28.492Z] Connection opened successfully
+[2026-08-13T20:04:50.222Z] Connection update: connecting
+[2026-08-13T20:04:52.214Z] Connection update: undefined
+[2026-08-13T20:04:52.214Z] QR Code received
+[2026-08-13T20:05:24.476Z] Connection update: undefined
+[2026-08-13T20:05:25.772Z] Connection update: close
+[2026-08-13T20:05:25.772Z] Connection closed. Status: 515, Reason: Stream Errored (restart required)
+[2026-08-13T20:05:25.773Z] Reconnection attempt 1/10 in 1000ms
+[2026-08-13T20:05:26.796Z] Connection update: connecting
+[2026-08-13T20:05:32.543Z] Connection update: undefined
+[2026-08-13T20:05:32.804Z] Connection update: open
+[2026-08-13T20:05:32.804Z] Connection opened successfully
+[2026-08-13T20:08:20.669Z] Connection update: connecting
+[2026-08-13T20:08:23.769Z] Connection update: undefined
+[2026-08-13T20:08:24.257Z] Connection update: undefined
+[2026-08-13T20:08:24.258Z] Connection update: open
+[2026-08-13T20:08:24.258Z] Connection opened successfully
+[2026-08-13T20:08:53.541Z] Connection update: close
+[2026-08-13T20:08:53.542Z] Connection closed. Status: 401, Reason: Stream Errored (conflict)
+[2026-08-13T20:08:53.542Z] Logged out, clearing session and restarting...
+[2026-08-13T20:08:53.960Z] Reconnection attempt 1/10 in 1000ms
+[2026-08-13T20:08:55.012Z] Connection update: connecting
+[2026-08-13T20:08:56.334Z] Connection update: undefined
+[2026-08-13T20:08:56.334Z] QR Code received
+[2026-08-13T20:09:08.253Z] Connection update: undefined
+[2026-08-13T20:09:09.032Z] Connection update: close
+[2026-08-13T20:09:09.032Z] Connection closed. Status: 515, Reason: Stream Errored (restart required)
+[2026-08-13T20:09:09.032Z] Reconnection attempt 2/10 in 2000ms
+[2026-08-13T20:09:11.043Z] Connection update: connecting
+[2026-08-13T20:09:14.912Z] Connection update: undefined
+[2026-08-13T20:09:15.220Z] Connection update: open
+[2026-08-13T20:09:15.220Z] Connection opened successfully

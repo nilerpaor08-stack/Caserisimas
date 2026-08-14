@@ -1,0 +1,45 @@
+[handleMsg]:  {
+  key: {
+    remoteJid: '1821284249696@lid',
+    remoteJidAlt: undefined,
+    fromMe: false,
+    id: 'AC2B15D3C466FEFADB9590E029C11582',
+    participant: '',
+    participantAlt: undefined,
+    addressingMode: 'lid'
+  },
+  category: undefined,
+  messageTimestamp: 1786651785,
+  pushName: 'Niler Padilla Ortiz',
+  broadcast: false,
+  message: Message {
+    conversation: 'Hola',
+    messageContextInfo: MessageContextInfo {
+      threadId: [],
+      deviceListMetadata: [DeviceListMetadata],
+      deviceListMetadataVersion: 2,
+      messageSecret: [Uint8Array]
+    }
+  },
+  body: 'Hola',
+  name: 'Niler Padilla Ortiz',
+  from: '1821284249696@lid',
+  host: '573226288155'
+}
+[QUEUE_SE_ENVIO]:  {
+  ref: 'ans_0cc523f7-f214-4e5f-85dd-500051c307de',
+  keyword: 'key_903ef262-1dfa-4275-af1b-d40fd2f2485a',
+  answer: '__call_action__',
+  options: {
+    media: undefined,
+    buttons: [],
+    capture: false,
+    delay: 0,
+    idle: undefined,
+    ref: undefined,
+    nested: [],
+    keyword: {},
+    callback: true
+  },
+  refSerialize: '45e39bfe62423aa1cc86a0e7a53248a7'
+}
